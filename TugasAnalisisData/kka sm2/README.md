@@ -1,8 +1,8 @@
 # 📊 ANALISIS DATA E-COMMERCE
 ## 👤 Author
-Nama: Bella Nur Hidayah
-Kelas: XI RPL 4
-Absen: 07
+Nama: Zahra Aurellia Thobaroni
+Kelas: XI RPL 6
+Absen: 36
 
 ---
 
